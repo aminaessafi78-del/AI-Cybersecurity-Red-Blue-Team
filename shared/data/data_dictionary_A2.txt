@@ -1,0 +1,41 @@
+
+DATA DICTIONARY - SCENARIO A2
+Project: AI-Powered Red Team & Blue Team
+
+1. timestamp
+   Date et heure de l'événement.
+
+2. source_ip
+   Adresse IP fictive source.
+
+3. destination_ip
+   Adresse IP fictive de destination.
+
+4. protocol
+   Protocole réseau : TCP, UDP ou HTTP.
+
+5. bytes_transferred
+   Volume de données transférées en octets.
+
+6. packet_count
+   Nombre de paquets simulés.
+
+7. duration_seconds
+   Durée de l'événement en secondes.
+
+8. scenario_id
+   Identifiant du scénario : A2.
+
+9. label
+   0 = Normal
+   1 = Anomalie simulée
+
+DATASET SUMMARY
+Total events: 200
+Normal events: 190
+Simulated anomalous events: 10
+
+All data are synthetic.
+No real network traffic was captured.
+The dataset is intended for controlled evaluation.
+Keep it separate from model training data.

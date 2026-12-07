@@ -1,0 +1,43 @@
+
+DATA DICTIONARY - SCENARIO A1
+Project: AI-Powered Red Team & Blue Team
+
+1. timestamp
+   Description: Date et heure de l'événement.
+
+2. source_ip
+   Description: Adresse IP fictive source.
+   Type: String
+
+3. username
+   Description: Identifiant utilisateur fictif.
+   Type: String
+
+4. event_type
+   Description: Type d'événement.
+   Value: LOGIN
+
+5. status
+   Description: Résultat de la connexion.
+   Values: SUCCESS, FAILED
+
+6. scenario_id
+   Description: Identifiant du scénario.
+   Value: A1
+
+7. label
+   Description: Étiquette de référence du scénario.
+   Values: 0 = Normal, 1 = Suspect simulé
+
+Dataset:
+   Total events: 200
+   Normal events: 190
+   Suspicious simulated events: 10
+
+Important:
+   All data are synthetic.
+   IP addresses are reserved for documentation or
+   fictional demonstration.
+   Labels describe the injected test scenario.
+   This dataset must be kept separate from Blue Team
+   training data when used for independent evaluation.
